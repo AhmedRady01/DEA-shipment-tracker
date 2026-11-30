@@ -4,7 +4,7 @@
 
 A simple, frontend-only tracker for DEA shipments. Log the expected shipments, log what was dispatched, and instantly see what was forgotten.
 
-🔗 **Live demo:** `https://YOUR-USERNAME.github.io/dea-shipment-tracker/`
+🔗 **Live demo:** `https://ahmedrady01.github.io/DEA-shipment-tracker/`
 
 ---
 
